@@ -77,6 +77,11 @@ AI数字人口播制作标准工具
 
 **Pictory**擅长把长内容变成短视频。输入博客或文档，系统会**自动抽取要点**、匹配素材与字幕，快速生成“讲解+B-roll”的结构。适合内容团队做“二次分发”，把白皮书、教程转成社媒视频，稳定提升频次与覆盖。
 
+## **[videos.social](https://videos.social/?utm_source=jjyr3-ai-text-to-video-platforms&utm_medium=directory&utm_campaign=listing-wave-d)**
+博客与提示词转可编辑无脸视频
+
+**videos.social**把博客、PDF 或提示词变成可编辑的脚本、分镜和配音，而不是一次锁定的重生成。适合内容营销和社交短视频。**起步**：免费 1 次渲染；积分包从 $10 起；1 积分 = 1 次渲染。
+
 ## **[InVideo](https://invideo.io)**
 模板驱动的社媒视频制作平台
 
